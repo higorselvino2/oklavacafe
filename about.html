@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us | Oklava Cafe — Palo Alto</title>
+<meta name="description" content="The story behind Oklava Cafe: how Elif Asli Uzun and Aziz Aslan brought authentic Turkish baklava, pastries and coffee to University Avenue, Palo Alto.">
+<link rel="canonical" href="https://www.oklavacafe.com/about.html">
+<meta name="theme-color" content="#8A4F28">
+<meta name="google" content="notranslate">
+<link rel="icon" type="image/png" href="images/logo_e_favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Jost:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#FAF2E4; --cream-2:#F1E2C8; --paper:#FFFBF3;
+  --ink:#241C16; --ink-soft:#6B5C4C;
+  --terracotta:#B5713F; --terracotta-deep:#8A4F28; --terracotta-tint:#F3E3D2;
+  --gold:#C9A66B; --gold-deep:#9C7C42;
+  --black:#171310;
+  --line:#E4D3B4;
+  --font-display:"Cormorant Garamond","Iowan Old Style",Georgia,serif;
+  --font-body:"Jost",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  --font-mono:"Space Mono","SFMono-Regular",Menlo,monospace;
+  --radius-md:16px; --radius-lg:30px;
+  --shadow-card:0 20px 44px -22px rgba(23,19,16,.45);
+  --shadow-soft:0 10px 26px -16px rgba(23,19,16,.35);
+  --maxw:1240px;
+}
+*,*::before,*::after{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--font-body);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden;}
+img{max-width:100%;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{margin:0;padding:0;list-style:none;}
+h1,h2,h3,h4{font-family:var(--font-display);font-weight:600;line-height:1.08;margin:0 0 .5em;color:var(--ink);}
+p{margin:0 0 1em;}
+.container{max-width:var(--maxw);margin:0 auto;padding:0 24px;}
+.eyebrow{font-family:var(--font-mono);font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--terracotta-deep);display:inline-flex;align-items:center;gap:.6em;margin-bottom:1em;}
+.eyebrow::before{content:"";width:24px;height:2px;background:var(--gold);display:inline-block;}
+.eyebrow.on-dark{color:var(--gold);}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;font-family:var(--font-body);font-weight:600;font-size:.95rem;padding:.95em 1.7em;border-radius:100px;border:1.5px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease,color .18s ease;white-space:nowrap;}
+.btn:hover{transform:translateY(-2px);}
+.btn-primary{background:var(--terracotta);color:var(--paper);box-shadow:var(--shadow-soft);}
+.btn-primary:hover{background:var(--terracotta-deep);}
+.btn-ghost{background:transparent;border-color:currentColor;color:var(--ink);}
+.btn-ghost:hover{background:var(--ink);color:var(--paper);}
+.btn-ghost.on-dark{color:var(--paper);}
+.btn-ghost.on-dark:hover{background:var(--paper);color:var(--terracotta-deep);}
+.btn-gold{background:var(--gold);color:var(--black);}
+.btn-gold:hover{background:var(--gold-deep);color:var(--paper);}
+
+/* Header (shared) */
+.site-header{position:sticky;top:0;z-index:100;background:rgba(250,242,228,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);}
+.header-inner{display:flex;align-items:center;justify-content:space-between;padding:12px 24px;max-width:var(--maxw);margin:0 auto;}
+.brand{display:flex;align-items:center;gap:12px;}
+.brand-logo{height:52px;width:52px;border-radius:50%;display:block;}
+.brand-word{font-family:var(--font-display);font-size:1.5rem;letter-spacing:.03em;color:var(--ink);}
+.brand-word small{display:block;font-family:var(--font-mono);font-size:.55rem;letter-spacing:.24em;color:var(--terracotta-deep);text-transform:uppercase;}
+.main-nav{display:flex;align-items:center;gap:2.2em;}
+.main-nav a{font-size:.95rem;font-weight:600;color:var(--ink-soft);position:relative;padding:.2em 0;transition:color .2s ease;}
+.main-nav a:hover,.main-nav a.active{color:var(--terracotta);}
+.main-nav a.active::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:var(--terracotta);}
+.header-cta{display:flex;align-items:center;gap:12px;}
+.nav-toggle{display:none;background:none;border:none;cursor:pointer;padding:6px;flex-direction:column;gap:5px;z-index:101;}
+.nav-toggle span{width:24px;height:2px;background:var(--ink);display:block;transition:transform .3s ease,opacity .3s ease;}
+@media (max-width:900px){
+  .main-nav{position:fixed;inset:0;top:82px;width:100vw;height:calc(100vh - 82px);height:calc(100dvh - 82px);background:var(--cream);display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding:4rem 1.6rem;gap:2.5rem;transform:translateX(100%);transition:transform .4s cubic-bezier(.4,0,.2,1),opacity .3s ease;overflow-y:auto;border-top:1px solid var(--line);z-index:100;opacity:0;visibility:hidden;}
+  .main-nav.open{transform:translateX(0);opacity:1;visibility:visible;}
+  .main-nav a{font-size:1.8rem;width:100%;text-align:center;display:block;}
+  .nav-toggle{display:flex;}
+  .header-cta .btn-ghost{display:none;}
+  .nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+  .nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0;}
+  .nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+}
+
+/* Page hero */
+.page-hero{padding:150px 24px 90px;text-align:center;background:linear-gradient(rgba(23,19,16,.58),rgba(23,19,16,.78)),url('images/gallery13.jpg') center 30%/cover no-repeat;}
+.page-hero h1{font-size:clamp(2.6rem,5.4vw,4rem);color:var(--paper);text-shadow:0 2px 12px rgba(0,0,0,.4);}
+.page-hero p{max-width:60ch;margin:0 auto;color:var(--cream-2);font-size:1.1rem;text-shadow:0 1px 4px rgba(0,0,0,.5);}
+.breadcrumb{font-family:var(--font-mono);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);margin-bottom:1em;display:block;}
+
+.pad{padding:100px 0;}
+
+/* Story split */
+.split .container{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;}
+.split.reverse .container{direction:rtl;}
+.split.reverse .container > *{direction:ltr;}
+.split-media img{border-radius:var(--radius-lg);box-shadow:var(--shadow-card);width:100%;height:480px;object-fit:cover;}
+.split-copy p{color:var(--ink-soft);font-size:1.06rem;}
+@media (max-width:900px){.split .container{grid-template-columns:1fr;}.split.reverse .container{direction:ltr;}.split-media img{height:340px;}}
+
+/* Values */
+.section-tinted{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:100px 0;}
+.section-head{max-width:640px;margin-bottom:2.6rem;}
+.section-head.center{margin-left:auto;margin-right:auto;text-align:center;}
+.section-head p{color:var(--ink-soft);font-size:1.08rem;}
+.values-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;}
+.value-card{background:var(--cream);border-radius:var(--radius-md);padding:34px 28px;box-shadow:var(--shadow-soft);text-align:center;}
+.value-card .num{font-family:var(--font-display);font-size:2.4rem;color:var(--gold-deep);display:block;margin-bottom:.3em;}
+.value-card h4{font-size:1.3rem;}
+.value-card p{color:var(--ink-soft);font-size:.95rem;margin:0;}
+@media (max-width:900px){.values-grid{grid-template-columns:1fr;}}
+
+/* Founders quote */
+.quote-band{background:var(--black);color:var(--cream);padding:100px 0;text-align:center;position:relative;overflow:hidden;}
+.quote-band::before{content:"";position:absolute;inset:0;background-image:radial-gradient(circle at 15% 20%,rgba(201,166,107,.14),transparent 40%),radial-gradient(circle at 85% 80%,rgba(181,113,63,.18),transparent 45%);pointer-events:none;}
+.quote-band .container{position:relative;max-width:820px;}
+.quote-band blockquote{font-family:var(--font-display);font-style:italic;font-size:clamp(1.5rem,3vw,2.2rem);color:var(--paper);margin:0 0 1.2rem;}
+.quote-band cite{font-family:var(--font-mono);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);font-style:normal;}
+
+/* Award strip */
+.award{padding:90px 0;}
+.award-inner{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;}
+.award-media img{border-radius:var(--radius-lg);box-shadow:var(--shadow-card);width:100%;height:400px;object-fit:cover;}
+.award-copy p{color:var(--ink-soft);font-size:1.06rem;}
+@media (max-width:900px){.award-inner{grid-template-columns:1fr;}.award-media img{height:320px;}}
+
+.about-cta{background:var(--terracotta);color:var(--paper);text-align:center;padding:80px 24px;}
+.about-cta h2{color:var(--paper);}
+.about-cta p{color:#F6E6D5;max-width:52ch;margin:0 auto 1.8rem;font-size:1.05rem;}
+.hero-ctas{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;}
+
+/* Footer */
+.site-footer{background:var(--ink);color:#EFE3CE;padding:64px 0 28px;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px;}
+.footer-brand p{color:#C9B7A0;max-width:32ch;font-size:.95rem;}
+.footer-col h5{font-family:var(--font-mono);font-size:.7rem;text-transform:uppercase;letter-spacing:.1em;color:var(--gold);margin-bottom:1.1em;}
+.footer-col li{margin-bottom:.7em;font-size:.95rem;}
+.footer-col a{color:#D9C7AC;transition:color .2s ease;}
+.footer-col a:hover{color:var(--gold);}
+.footer-social{display:flex;gap:12px;margin-top:1.2em;}
+.footer-social a{width:42px;height:42px;border-radius:50%;border:1px solid #4B3E2E;display:flex;align-items:center;justify-content:center;transition:all .2s ease;font-size:1.1rem;}
+.footer-social a:hover{border-color:var(--gold);color:var(--gold);}
+.footer-bottom{margin-top:52px;padding-top:24px;border-top:1px solid #3A2F22;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:.82rem;color:#9C8A70;}
+@media (max-width:900px){.footer-grid{grid-template-columns:1fr 1fr;}}
+@media (max-width:560px){.footer-grid{grid-template-columns:1fr;}}
+
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .8s ease-out,transform .8s ease-out;}
+.reveal.active{opacity:1;transform:translateY(0);}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="brand" aria-label="Oklava Cafe Home">
+      <img src="images/logo_e_favicon.png" alt="Oklava Cafe emblem" class="brand-logo">
+      <span class="brand-word">Oklava<small>Layers of Taste</small></span>
+    </a>
+    <nav class="main-nav" id="main-nav">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="about.html" class="active">About</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="header-cta">
+      <a href="tel:+16505614898" class="btn btn-ghost">Call Us</a>
+      <a href="https://order.toasttab.com/online/oklava" target="_blank" rel="noopener" class="btn btn-primary">Order Online</a>
+      <button class="nav-toggle" id="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="container">
+    <span class="breadcrumb">Our Story</span>
+    <h1>A little bit of Bursa, rolled out on University Avenue.</h1>
+    <p>Oklava began with a simple problem: nowhere nearby served the Turkish flavors our founders grew up with. So they built the place themselves.</p>
+  </div>
+</section>
+
+<section class="pad split reveal">
+  <div class="container">
+    <div class="split-media">
+      <img src="images/gallery08__1_.jpg" alt="Oklava team member carrying a fresh tray of pistachio baklava at the counter" loading="lazy">
+    </div>
+    <div class="split-copy">
+      <span class="eyebrow">How It Started</span>
+      <h2>Elif Asli Uzun &amp; Aziz Aslan opened Oklava because no one else would.</h2>
+      <p>Unable to find readily available Turkish food in the area, Elif and her business partner Aziz decided to open their own café on University Avenue. Elif, a graphic artist by trade, designed the interior herself, picked the products and curated the menu. Aziz runs daily operations — staffing, sourcing and making sure every tray leaving the kitchen meets the standard they set for themselves.</p>
+      <p>The name says it all: <em>oklava</em> is the Turkish word for the thin rolling pin used to stretch baklava dough down to roughly forty layers. It's the tool at the center of everything they serve.</p>
+    </div>
+  </div>
+</section>
+
+<section class="pad split reverse reveal">
+  <div class="container">
+    <div class="split-media">
+      <img src="images/gallery5.jpg" alt="Hands cutting into a slice of baklava with a fork and knife" loading="lazy">
+    </div>
+    <div class="split-copy">
+      <span class="eyebrow">From Bursa &amp; Istanbul</span>
+      <h2>Imported where it matters, finished in-house every day.</h2>
+      <p>The baklava, Turkish delights and pastries start their journey in Bursa and Istanbul, made with the finest ingredients — Turkish pistachios included. From there, the Oklava kitchen takes over: rolling, baking and finishing each tray fresh, so what reaches the counter tastes like it just came out of a home kitchen in Anatolia, not off a truck.</p>
+      <p>Alongside the pastry case sits a full coffee bar pouring KENZ Coffee and RISHI Tea — because a proper Turkish café is just as much about the coffee and tea as it is about what's under the glass.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section-tinted reveal">
+  <div class="container">
+    <div class="section-head center">
+      <span class="eyebrow">What We Stand For</span>
+      <h2>Three things we don't compromise on</h2>
+    </div>
+    <div class="values-grid">
+      <div class="value-card">
+        <span class="num">01</span>
+        <h4>Authentic Recipes</h4>
+        <p>Every pastry, baklava and dessert is crafted with recipes passed down and premium ingredients sourced with care.</p>
+      </div>
+      <div class="value-card">
+        <span class="num">02</span>
+        <h4>Turkish Hospitality</h4>
+        <p>A warm welcome, a glass of tea, and a seat at the table — the same hospitality you'd find in a home in Türkiye.</p>
+      </div>
+      <div class="value-card">
+        <span class="num">03</span>
+        <h4>Family Run</h4>
+        <p>Elif and Aziz still shape the menu, the space and the standard — this isn't a franchise, it's their café.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="quote-band reveal">
+  <div class="container">
+    <span class="eyebrow on-dark">In Their Words</span>
+    <blockquote>"Every pastry, baklava, and dessert is crafted with authentic recipes, premium ingredients, and a passion for sharing Turkish hospitality."</blockquote>
+    <cite>— The Oklava Team</cite>
+  </div>
+</section>
+
+<section class="award pad reveal">
+  <div class="container award-inner">
+    <div class="award-media">
+      <img src="images/gallery07__1_.jpg" alt="Oklava owners receiving a City of Palo Alto certificate of honor" loading="lazy">
+    </div>
+    <div class="award-copy">
+      <span class="eyebrow">Recognized by the City</span>
+      <h2>A neighborhood favorite, made official.</h2>
+      <p>Since opening its doors, Oklava has grown from a small storefront into one of University Avenue's most-loved corners — earning a City of Palo Alto Certificate of Honor along the way, and write-ups in Punch Magazine, Eater SF, Palo Alto Online and Metro Silicon Valley.</p>
+      <p>None of it changes how the café runs day to day: the same team, the same recipes, the same tray of baklava finished fresh every morning.</p>
+    </div>
+  </div>
+</section>
+
+<section class="about-cta reveal">
+  <div class="container">
+    <h2>Come taste it for yourself</h2>
+    <p>Baklava, breakfast, coffee and tea are waiting at 205 University Ave — pull up a chair.</p>
+    <div class="hero-ctas">
+      <a href="menu.html" class="btn btn-gold">View The Menu</a>
+      <a href="contact.html" class="btn btn-ghost on-dark">Get Directions</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a href="index.html" class="brand" aria-label="Oklava Cafe Home">
+        <img src="images/logo_e_favicon.png" alt="Oklava Cafe emblem" class="brand-logo" style="height:64px;width:64px;margin-bottom:15px;">
+      </a>
+      <p>Turkish baklava, breakfast and coffee, made with imported ingredients and finished fresh every day on University Avenue.</p>
+      <div class="footer-social"><a href="https://www.instagram.com/oklavacafe" target="_blank" rel="noopener" aria-label="Instagram">IG</a></div>
+    </div>
+    <div class="footer-col">
+      <h5>Explore</h5>
+      <ul>
+        <li><a href="menu.html">Full Menu</a></li>
+        <li><a href="about.html">Our Story</a></li>
+        <li><a href="gallery.html">Photo Gallery</a></li>
+        <li><a href="contact.html">Contact &amp; Hours</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Visit</h5>
+      <ul>
+        <li>205 University Ave</li>
+        <li>Palo Alto, CA 94301</li>
+        <li><a href="tel:+16505614898">(650) 561-4898</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Order</h5>
+      <ul>
+        <li><a href="https://order.toasttab.com/online/oklava" target="_blank" rel="noopener">Pickup Online →</a></li>
+        <li><a href="https://www.doordash.com/store/oklava-cafe-palo-alto-26024954/?pickup=true" target="_blank" rel="noopener">Delivery on DoorDash →</a></li>
+        <li><a href="https://order.toasttab.com/egiftcards/oklava" target="_blank" rel="noopener">Send a Gift Card →</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© <span class="year"></span> Oklava Cafe. All rights reserved.</span>
+    <span>Layers of taste, made fresh daily.</span>
+  </div>
+</footer>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  const toggleBtn = document.getElementById('mobile-menu-btn');
+  const nav = document.getElementById('main-nav');
+  if (toggleBtn && nav) {
+    toggleBtn.addEventListener('click', function () {
+      const isOpen = nav.classList.toggle('open');
+      toggleBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+    nav.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => { nav.classList.remove('open'); toggleBtn.setAttribute('aria-expanded', 'false'); });
+    });
+  }
+  document.querySelectorAll('.year').forEach(el => { el.textContent = new Date().getFullYear(); });
+
+  const revealElements = document.querySelectorAll('.reveal');
+  if (revealElements.length > 0 && 'IntersectionObserver' in window) {
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('active'); });
+    }, { rootMargin: '0px 0px -10% 0px', threshold: 0 });
+    revealElements.forEach(el => revealObserver.observe(el));
+  } else { revealElements.forEach(el => el.classList.add('active')); }
+});
+</script>
+</body>
+</html>

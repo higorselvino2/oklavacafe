@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact &amp; Hours | Oklava Cafe — Palo Alto</title>
+<meta name="description" content="Visit Oklava Cafe at 205 University Ave, Palo Alto, CA. Hours, phone number, directions, and links to order pickup, delivery or a gift card.">
+<link rel="canonical" href="https://www.oklavacafe.com/contact.html">
+<meta name="theme-color" content="#8A4F28">
+<meta name="google" content="notranslate">
+<link rel="icon" type="image/png" href="images/logo_e_favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Jost:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#FAF2E4; --cream-2:#F1E2C8; --paper:#FFFBF3;
+  --ink:#241C16; --ink-soft:#6B5C4C;
+  --terracotta:#B5713F; --terracotta-deep:#8A4F28; --terracotta-tint:#F3E3D2;
+  --gold:#C9A66B; --gold-deep:#9C7C42;
+  --black:#171310;
+  --line:#E4D3B4;
+  --font-display:"Cormorant Garamond","Iowan Old Style",Georgia,serif;
+  --font-body:"Jost",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  --font-mono:"Space Mono","SFMono-Regular",Menlo,monospace;
+  --radius-md:16px; --radius-lg:30px;
+  --shadow-card:0 20px 44px -22px rgba(23,19,16,.45);
+  --shadow-soft:0 10px 26px -16px rgba(23,19,16,.35);
+  --maxw:1240px;
+}
+*,*::before,*::after{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--font-body);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden;}
+img{max-width:100%;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{margin:0;padding:0;list-style:none;}
+h1,h2,h3{font-family:var(--font-display);font-weight:600;line-height:1.08;margin:0 0 .5em;color:var(--ink);}
+p{margin:0 0 1em;}
+.container{max-width:var(--maxw);margin:0 auto;padding:0 24px;}
+.eyebrow{font-family:var(--font-mono);font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--terracotta-deep);display:inline-flex;align-items:center;gap:.6em;margin-bottom:1em;}
+.eyebrow::before{content:"";width:24px;height:2px;background:var(--gold);display:inline-block;}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;font-family:var(--font-body);font-weight:600;font-size:.95rem;padding:.95em 1.7em;border-radius:100px;border:1.5px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease,color .18s ease;white-space:nowrap;}
+.btn:hover{transform:translateY(-2px);}
+.btn-primary{background:var(--terracotta);color:var(--paper);box-shadow:var(--shadow-soft);}
+.btn-primary:hover{background:var(--terracotta-deep);}
+.btn-ghost{background:transparent;border-color:currentColor;color:var(--ink);}
+.btn-ghost:hover{background:var(--ink);color:var(--paper);}
+.btn-gold{background:var(--gold);color:var(--black);}
+.btn-gold:hover{background:var(--gold-deep);color:var(--paper);}
+
+.site-header{position:sticky;top:0;z-index:100;background:rgba(250,242,228,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);}
+.header-inner{display:flex;align-items:center;justify-content:space-between;padding:12px 24px;max-width:var(--maxw);margin:0 auto;}
+.brand{display:flex;align-items:center;gap:12px;}
+.brand-logo{height:52px;width:52px;border-radius:50%;display:block;}
+.brand-word{font-family:var(--font-display);font-size:1.5rem;letter-spacing:.03em;color:var(--ink);}
+.brand-word small{display:block;font-family:var(--font-mono);font-size:.55rem;letter-spacing:.24em;color:var(--terracotta-deep);text-transform:uppercase;}
+.main-nav{display:flex;align-items:center;gap:2.2em;}
+.main-nav a{font-size:.95rem;font-weight:600;color:var(--ink-soft);position:relative;padding:.2em 0;transition:color .2s ease;}
+.main-nav a:hover,.main-nav a.active{color:var(--terracotta);}
+.main-nav a.active::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:var(--terracotta);}
+.header-cta{display:flex;align-items:center;gap:12px;}
+.nav-toggle{display:none;background:none;border:none;cursor:pointer;padding:6px;flex-direction:column;gap:5px;z-index:101;}
+.nav-toggle span{width:24px;height:2px;background:var(--ink);display:block;transition:transform .3s ease,opacity .3s ease;}
+@media (max-width:900px){
+  .main-nav{position:fixed;inset:0;top:82px;width:100vw;height:calc(100vh - 82px);height:calc(100dvh - 82px);background:var(--cream);display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding:4rem 1.6rem;gap:2.5rem;transform:translateX(100%);transition:transform .4s cubic-bezier(.4,0,.2,1),opacity .3s ease;overflow-y:auto;border-top:1px solid var(--line);z-index:100;opacity:0;visibility:hidden;}
+  .main-nav.open{transform:translateX(0);opacity:1;visibility:visible;}
+  .main-nav a{font-size:1.8rem;width:100%;text-align:center;display:block;}
+  .nav-toggle{display:flex;}
+  .header-cta .btn-ghost{display:none;}
+  .nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+  .nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0;}
+  .nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+}
+
+.page-header{padding:130px 24px 60px;background:linear-gradient(180deg,rgba(181,113,63,.08),transparent);border-bottom:1px solid var(--line);text-align:center;}
+.page-header h1{font-size:clamp(2.5rem,5vw,3.6rem);}
+.page-header p{max-width:58ch;margin:0 auto;color:var(--ink-soft);font-size:1.08rem;}
+.breadcrumb{font-family:var(--font-mono);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--terracotta-deep);margin-bottom:1em;display:block;}
+
+.pad{padding:90px 0;}
+.contact-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:56px;align-items:start;}
+.info-card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius-lg);padding:40px;box-shadow:var(--shadow-soft);}
+.info-list li{display:flex;gap:16px;padding:18px 0;border-top:1px solid var(--line);align-items:flex-start;}
+.info-list li:first-child{border-top:none;padding-top:0;}
+.info-list b{font-family:var(--font-mono);font-size:.66rem;text-transform:uppercase;letter-spacing:.08em;color:var(--terracotta-deep);width:100px;flex:none;padding-top:.2em;}
+.info-list span{color:var(--ink-soft);}
+.hours-table{width:100%;border-collapse:collapse;margin-top:6px;}
+.hours-table td{padding:8px 0;border-top:1px dashed var(--line);font-size:.95rem;}
+.hours-table td:first-child{color:var(--ink);font-weight:600;}
+.hours-table td:last-child{text-align:right;color:var(--ink-soft);font-family:var(--font-mono);font-size:.85rem;}
+.hours-table tr:first-child td{border-top:none;}
+.quick-links{display:flex;gap:12px;flex-wrap:wrap;margin-top:1.6rem;}
+.map-frame{border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--shadow-card);border:0;height:100%;min-height:480px;}
+.map-frame iframe{width:100%;height:100%;border:0;display:block;}
+@media (max-width:900px){.contact-grid{grid-template-columns:1fr;}.map-frame{min-height:340px;}}
+
+.reach-band{background:var(--black);color:var(--cream);padding:90px 0;position:relative;overflow:hidden;text-align:center;}
+.reach-band::before{content:"";position:absolute;inset:0;background-image:radial-gradient(circle at 15% 20%,rgba(201,166,107,.14),transparent 40%),radial-gradient(circle at 85% 80%,rgba(181,113,63,.18),transparent 45%);pointer-events:none;}
+.reach-band .container{position:relative;}
+.reach-band h2{color:var(--paper);}
+.reach-band p{color:#EFE3CE;max-width:56ch;margin:0 auto 1.8rem;font-size:1.06rem;}
+.hero-ctas{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;}
+.btn-ghost.on-dark{color:var(--paper);}
+.btn-ghost.on-dark:hover{background:var(--paper);color:var(--terracotta-deep);}
+
+.site-footer{background:var(--ink);color:#EFE3CE;padding:64px 0 28px;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px;}
+.footer-brand p{color:#C9B7A0;max-width:32ch;font-size:.95rem;}
+.footer-col h5{font-family:var(--font-mono);font-size:.7rem;text-transform:uppercase;letter-spacing:.1em;color:var(--gold);margin-bottom:1.1em;}
+.footer-col li{margin-bottom:.7em;font-size:.95rem;}
+.footer-col a{color:#D9C7AC;transition:color .2s ease;}
+.footer-col a:hover{color:var(--gold);}
+.footer-social{display:flex;gap:12px;margin-top:1.2em;}
+.footer-social a{width:42px;height:42px;border-radius:50%;border:1px solid #4B3E2E;display:flex;align-items:center;justify-content:center;transition:all .2s ease;font-size:1.1rem;}
+.footer-social a:hover{border-color:var(--gold);color:var(--gold);}
+.footer-bottom{margin-top:52px;padding-top:24px;border-top:1px solid #3A2F22;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:.82rem;color:#9C8A70;}
+@media (max-width:900px){.footer-grid{grid-template-columns:1fr 1fr;}}
+@media (max-width:560px){.footer-grid{grid-template-columns:1fr;}}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="brand" aria-label="Oklava Cafe Home">
+      <img src="images/logo_e_favicon.png" alt="Oklava Cafe emblem" class="brand-logo">
+      <span class="brand-word">Oklava<small>Layers of Taste</small></span>
+    </a>
+    <nav class="main-nav" id="main-nav">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="about.html">About</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+    <div class="header-cta">
+      <a href="tel:+16505614898" class="btn btn-ghost">Call Us</a>
+      <a href="https://order.toasttab.com/online/oklava" target="_blank" rel="noopener" class="btn btn-primary">Order Online</a>
+      <button class="nav-toggle" id="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<header class="page-header">
+  <div class="container">
+    <span class="breadcrumb">We'd Love To See You</span>
+    <h1>Visit &amp; Contact</h1>
+    <p>Right on University Avenue in downtown Palo Alto — easy to find, easy to linger in.</p>
+  </div>
+</header>
+
+<main class="pad" id="map">
+  <div class="container contact-grid">
+    <div class="info-card">
+      <span class="eyebrow">Get In Touch</span>
+      <ul class="info-list">
+        <li><b>Address</b><span>205 University Ave<br>Palo Alto, CA 94301</span></li>
+        <li><b>Phone</b><span><a href="tel:+16505614898" style="text-decoration:underline;">(650) 561-4898</a></span></li>
+        <li><b>Instagram</b><span><a href="https://www.instagram.com/oklavacafe" target="_blank" rel="noopener" style="text-decoration:underline;">@oklavacafe</a></span></li>
+      </ul>
+
+      <h3 style="margin-top:2rem;">Hours</h3>
+      <table class="hours-table">
+        <tr><td>Monday</td><td>8:00 AM – 10:00 PM</td></tr>
+        <tr><td>Tuesday</td><td>8:00 AM – 10:00 PM</td></tr>
+        <tr><td>Wednesday</td><td>8:00 AM – 10:00 PM</td></tr>
+        <tr><td>Thursday</td><td>8:00 AM – 10:00 PM</td></tr>
+        <tr><td>Friday</td><td>8:00 AM – 10:00 PM</td></tr>
+        <tr><td>Saturday</td><td>8:00 AM – 11:00 PM</td></tr>
+        <tr><td>Sunday</td><td>8:00 AM – 10:00 PM</td></tr>
+      </table>
+      <p style="font-size:.85rem;color:var(--ink-soft);margin-top:.8rem;">Hours can shift for holidays — a quick call ahead never hurts.</p>
+
+      <div class="quick-links">
+        <a href="https://order.toasttab.com/online/oklava" target="_blank" rel="noopener" class="btn btn-primary">Order Pickup</a>
+        <a href="https://www.doordash.com/store/oklava-cafe-palo-alto-26024954/?pickup=true" target="_blank" rel="noopener" class="btn btn-ghost">Order Delivery</a>
+        <a href="https://order.toasttab.com/egiftcards/oklava" target="_blank" rel="noopener" class="btn btn-ghost">Gift Card</a>
+      </div>
+    </div>
+
+    <div class="map-frame">
+      <iframe src="https://www.google.com/maps?q=205+University+Ave,+Palo+Alto,+CA+94301&output=embed" title="Map to Oklava Cafe" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </div>
+</main>
+
+<section class="reach-band">
+  <div class="container">
+    <span class="eyebrow on-dark" style="justify-content:center;">Prefer To Order Ahead?</span>
+    <h2>Skip the line, not the flavor</h2>
+    <p>Order pickup or delivery, or send someone a taste of Oklava with a digital gift card — all just a tap away.</p>
+    <div class="hero-ctas">
+      <a href="https://order.toasttab.com/online/oklava" target="_blank" rel="noopener" class="btn btn-gold">Order Pickup</a>
+      <a href="https://www.doordash.com/store/oklava-cafe-palo-alto-26024954/?pickup=true" target="_blank" rel="noopener" class="btn btn-ghost on-dark">Order Delivery</a>
+      <a href="menu.html" class="btn btn-ghost on-dark">View The Menu</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a href="index.html" class="brand" aria-label="Oklava Cafe Home">
+        <img src="images/logo_e_favicon.png" alt="Oklava Cafe emblem" class="brand-logo" style="height:64px;width:64px;margin-bottom:15px;">
+      </a>
+      <p>Turkish baklava, breakfast and coffee, made with imported ingredients and finished fresh every day on University Avenue.</p>
+      <div class="footer-social"><a href="https://www.instagram.com/oklavacafe" target="_blank" rel="noopener" aria-label="Instagram">IG</a></div>
+    </div>
+    <div class="footer-col">
+      <h5>Explore</h5>
+      <ul>
+        <li><a href="menu.html">Full Menu</a></li>
+        <li><a href="about.html">Our Story</a></li>
+        <li><a href="gallery.html">Photo Gallery</a></li>
+        <li><a href="contact.html">Contact &amp; Hours</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Visit</h5>
+      <ul>
+        <li>205 University Ave</li>
+        <li>Palo Alto, CA 94301</li>
+        <li><a href="tel:+16505614898">(650) 561-4898</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Order</h5>
+      <ul>
+        <li><a href="https://order.toasttab.com/online/oklava" target="_blank" rel="noopener">Pickup Online →</a></li>
+        <li><a href="https://www.doordash.com/store/oklava-cafe-palo-alto-26024954/?pickup=true" target="_blank" rel="noopener">Delivery on DoorDash →</a></li>
+        <li><a href="https://order.toasttab.com/egiftcards/oklava" target="_blank" rel="noopener">Send a Gift Card →</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© <span class="year"></span> Oklava Cafe. All rights reserved.</span>
+    <span>Layers of taste, made fresh daily.</span>
+  </div>
+</footer>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  const toggleBtn = document.getElementById('mobile-menu-btn');
+  const nav = document.getElementById('main-nav');
+  if (toggleBtn && nav) {
+    toggleBtn.addEventListener('click', function () {
+      const isOpen = nav.classList.toggle('open');
+      toggleBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+    nav.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => { nav.classList.remove('open'); toggleBtn.setAttribute('aria-expanded', 'false'); });
+    });
+  }
+  document.querySelectorAll('.year').forEach(el => { el.textContent = new Date().getFullYear(); });
+});
+</script>
+</body>
+</html>
